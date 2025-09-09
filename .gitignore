@@ -1,0 +1,43 @@
+# ---- Python basics ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual envs
+venv/
+.env/
+.env.*   # e.g. .env.local, .env.dev
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs & caches
+*.log
+.DS_Store
+Thumbs.db
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Editors / OS
+.vscode/
+.idea/
+
+# ---- App-specific ----
+# user uploads shouldn't be in git
+uploads/**
+!uploads/.gitkeep
+
+# if you generate images/files to static/output, ignore them
+static/output/**
+!static/output/.gitkeep
+
+# Flask instance folder (if you use it)
+instance/
