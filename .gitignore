@@ -41,3 +41,7 @@ static/output/**
 
 # Flask instance folder (if you use it)
 instance/
+
+
+uploads/
+static/
